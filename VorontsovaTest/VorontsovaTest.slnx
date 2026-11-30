@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../LibraryLib/LibraryLib/LibraryLib/LibraryLib.csproj" />
+  <Project Path="VorontsovaTest/VorontsovaTest.csproj" />
+</Solution>
